@@ -1,5 +1,3 @@
-# Specifikace zápočtového programu - Simcity
-
 Cílem je implementovat hru podobnou [Simcity](https://en.wikipedia.org/wiki/SimCity).
 
 ## Fungování hry
@@ -9,8 +7,10 @@ Cílem je implementovat hru podobnou [Simcity](https://en.wikipedia.org/wiki/Sim
     odstěhují, a menší pravděpodobnost, že se lidé přistěhují.
 - Hráč může ovlivnit rychlost simulace, či ji pozastavit.
 - Hráč může ovlivňovat rozložení mapy stavěním/bouráním residencí, obchodů a cest.
-  - Každá cesta má úroveň 1-5. Čím vyšší úroveň cesty, tím hustší dopravu zvládá. Čím vyšší je úroveň cesty, tím
-    dražší je její provoz (město platí pravidelně fixní částku)
+  - Každá cesta má úroveň 1-5. Čím vyšší úroveň cesty, tím hustší dopravu zvládá. Čím vyšši je úroveň cesty, tím
+    dražší je její provoz (město platí fixní poplatky)
+  - Hráč může investovat do městské hromadné dopravy a tím vylepšit vlastnosti všech cest. Městská hromadná doprava
+    má úrovně 1-5. Čím vyšší úroveň městské hromadné dorapvy, tím dražší je její provoz.
 - V průběhu hry mohou nastat náhodné události jako přírodní katastrofy, které ovlivňují chování města a jeho finance.
 - Uživatel může svou hru uložit do souboru a naopak hru z souboru načíst.
 - Simulace běží _paralelně_.
@@ -37,6 +37,4 @@ Cílem je implementovat hru podobnou [Simcity](https://en.wikipedia.org/wiki/Sim
 
 - Hráč může investovat do nemocnic za účelem snížení šance na úmrtí občanů.
 - Hráč může investovat do vzdělání za účelem zvýšení příjmů občanů.
-- Hráč může postavit letiště za účelem zvýšení počtu turistů.
-- Hráč může investovat do městské hromadné dopravy a tím vylepšit vlastnosti všech cest. Městská hromadná doprava
-  má úrovně 1-5. Čím vyšší úroveň městské hromadné dopravy, tím dražší je její provoz.
+- Hráč může postavit lětiště za účelem zvýšení počtu turistů.
