@@ -8,7 +8,7 @@ prvních residencí, cest a obchodů. Poté začne simulace města a hráč zís
 Peníze může investovat do rozvoje města, ale měl by být připraven na neočekávané výdaje.
 
 Město lze rozvíjet stavbou nových residencí, cest a obchodů, ale také vylepšováním cest
-čí městské hromadné dopravy. Do města přijíždějí noví obyvatelé a je třeba zajistít
+či městské hromadné dopravy. Do města přijíždějí noví obyvatelé a je třeba zajistit
 aby město mělo dostatek residencí pro jejich ubytování. Do města přicházejí turisté,
 kteří chtějí nakupovat. Aby mohli turisté nakupovat, je třeba zajistit dostatek obchodů.
 
