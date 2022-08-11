@@ -4,7 +4,7 @@ Program je rozdělen na 3 scény.
 2. Herní scéna
 3. Scéna informující uživatele o prohře
 
-1. a 3. scéna obsahují pouze prvky uživatelského rozhraní měnící scény.
+Scény 1 a 3 obsahují pouze prvky uživatelského rozhraní měnící scény.
 Tyto prvky pracují se systémem ukládání hry, které bude blíže popsán později.
 
 2. scéna obsahuje veškeré prvky, které umožňují uživateli ovlivňovat simulaci města.
