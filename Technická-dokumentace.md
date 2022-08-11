@@ -36,6 +36,9 @@ zrychlit.
 Mnoho pravidelných událostí, které nemělo smysl paralelizovat, jako pravidelná platba
 za provoz silnic, či městské hromadné dopravy jsou implementovány pomocí *Unity coroutines*.
 
+Občané a turisté obsahují náhodná jména. Tato jména jsou náhodně generovaná pomocí knihovny
+[Faker.Net](https://github.com/Kuree/Faker.Net).
+
 ## Ukládání hry
 
 Stav hry se serializuje do formátů json a ukládá se do persistentního uložiště aplikace.
