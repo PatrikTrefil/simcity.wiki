@@ -14,7 +14,7 @@ editují příslušné objekty herní simulace, které jsou popsány níže.
 
 ## Simulace města
 
-Simulace probíhá ve více vláknech a probíhá po jednotlivých krocích. Každý krok
+Simulace probíhá ve více vláknech a probíhá po jednotlivých krocích. V každém kroku
 se simulují první paralelně všichni občané a poté paralelně všichni turisté.
 Mezi kroky se řeší vstupy od uživatele jako editace mapy apod. v hlavním vlákně.
 Paralelizace je řešena pomocí thread poolu a nepoužívá nic z UnityEngine, jelikož
