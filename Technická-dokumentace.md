@@ -7,7 +7,7 @@ Program je rozdělen na 3 scény.
 Scény 1 a 3 obsahují pouze prvky uživatelského rozhraní měnící scény.
 Tyto prvky pracují se systémem ukládání hry, které bude blíže popsán později.
 
-2. scéna obsahuje veškeré prvky, které umožňují uživateli ovlivňovat simulaci města.
+Scéna 2 obsahuje veškeré prvky, které umožňují uživateli ovlivňovat simulaci města.
 K dispozici jsou prvky pro změnu daňové sazby, editaci mapy, vylepšení městské hromadné
 dopravy a ovlivnění rychlosti času. Tyto prvky spouští kód v hlavním vlákně a přímočaře
 editují příslušné objekty herní simulace, které jsou popsány níže.
